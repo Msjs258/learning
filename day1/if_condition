@@ -1,0 +1,29 @@
+'''
+x = int( input("What's x? "))
+y = int ( input("What's y? "))
+
+
+ #基本条件语句
+if x<y:
+    print("x is less than y")
+elif x>y:
+    print("x is grater than y")
+else:
+    print("x is equal to y")
+'''
+#and与 or或 not非
+#True   False 
+
+
+#match条件语句
+name = input("What's your name? ")
+
+match name:
+    case "Harry" | "Pual":
+        print("chongqin")
+    case "David":
+        print("beijin")
+    case _:
+        print("Where ?")
+
+
